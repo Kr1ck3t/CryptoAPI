@@ -1,0 +1,14 @@
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/bin/Debug/net8.0/CryptoDAL.deps.json
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/bin/Debug/net8.0/CryptoDAL.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/bin/Debug/net8.0/CryptoDAL.pdb
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.GeneratedMSBuildEditorConfig.editorconfig
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.AssemblyInfoInputs.cache
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.AssemblyInfo.cs
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.csproj.CoreCompileInputs.cache
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/refint/CryptoDAL.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.pdb
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/ref/CryptoDAL.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.csproj.AssemblyReference.cache
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/bin/Debug/net8.0/CryptoDAL.runtimeconfig.json
+/home/andrew/LockInPhase/CryptoAPI/CryptoDAL/obj/Debug/net8.0/CryptoDAL.genruntimeconfig.cache

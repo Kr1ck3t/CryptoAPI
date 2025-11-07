@@ -1,0 +1,3 @@
+dotnet ef database update --project CryptoDAL --startup-project CryptoAPI
+
+dotnet ef migrations add SecondCreate --project CryptoDAL --startup-project CryptoAPI

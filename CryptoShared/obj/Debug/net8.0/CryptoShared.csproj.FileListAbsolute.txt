@@ -1,0 +1,11 @@
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/CryptoShared.GeneratedMSBuildEditorConfig.editorconfig
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/CryptoShared.AssemblyInfoInputs.cache
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/CryptoShared.AssemblyInfo.cs
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/CryptoShared.csproj.CoreCompileInputs.cache
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/bin/Debug/net8.0/CryptoShared.deps.json
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/bin/Debug/net8.0/CryptoShared.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/bin/Debug/net8.0/CryptoShared.pdb
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/CryptoShared.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/refint/CryptoShared.dll
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/CryptoShared.pdb
+/home/andrew/LockInPhase/CryptoAPI/CryptoShared/obj/Debug/net8.0/ref/CryptoShared.dll

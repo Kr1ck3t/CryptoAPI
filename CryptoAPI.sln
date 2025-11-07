@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CryptoAPI", "CryptoAPI\CryptoAPI.csproj", "{E14CC548-D63C-43C8-93CF-EF4597C3E0ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CryptoDAL", "CryptoDAL\CryptoDAL.csproj", "{0A0F8960-5F9D-434C-963D-B507BF1356D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CryptoBLL", "CryptoBLL\CryptoBLL.csproj", "{7E9F2130-8809-468A-B3FE-9DF3A0B44DBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CryptoShared", "CryptoShared\CryptoShared.csproj", "{72DA72D4-01A6-4F9E-A11A-B860FDB8BF7D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E14CC548-D63C-43C8-93CF-EF4597C3E0ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E14CC548-D63C-43C8-93CF-EF4597C3E0ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E14CC548-D63C-43C8-93CF-EF4597C3E0ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E14CC548-D63C-43C8-93CF-EF4597C3E0ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A0F8960-5F9D-434C-963D-B507BF1356D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A0F8960-5F9D-434C-963D-B507BF1356D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A0F8960-5F9D-434C-963D-B507BF1356D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A0F8960-5F9D-434C-963D-B507BF1356D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E9F2130-8809-468A-B3FE-9DF3A0B44DBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E9F2130-8809-468A-B3FE-9DF3A0B44DBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E9F2130-8809-468A-B3FE-9DF3A0B44DBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E9F2130-8809-468A-B3FE-9DF3A0B44DBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72DA72D4-01A6-4F9E-A11A-B860FDB8BF7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72DA72D4-01A6-4F9E-A11A-B860FDB8BF7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72DA72D4-01A6-4F9E-A11A-B860FDB8BF7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72DA72D4-01A6-4F9E-A11A-B860FDB8BF7D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

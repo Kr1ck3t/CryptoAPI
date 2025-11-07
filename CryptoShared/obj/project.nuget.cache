@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "f3MG2n19upU=",
+  "success": true,
+  "projectFilePath": "/home/andrew/LockInPhase/CryptoAPI/CryptoShared/CryptoShared.csproj",
+  "expectedPackageFiles": [
+    "/home/andrew/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.20/microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
